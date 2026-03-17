@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultoría Bosco</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        box-sizing: border-box;
+    }
+    div#capa-superior{
+        color: white;
+        background-color: black;
+        padding: 20px;
+        position: sticky;
+        top:0;
+    }
+    div#capa-superior label{color:white;}
+</style>
+<body>
+    <!-- Selector de idioma -->
+    <div id="capa-superior">
+    <label>Idioma:</label>
+    <select id="idioma" onchange="cambiarIdioma()">
+        <option value="es">Español</option>
+        <option value="en">Inglés</option>
+        <option value="fr">Francés</option>
+        <option value="it">Italiano</option>
+    </select>
+    Español<input type="radio" name="idioma" id="espa" value="es" checked> 
+    Inglés<input type="radio" name="idioma" id="en" value="en"> 
+    Francés<input type="radio" name="idioma" id="fr" value="fr"> 
+    Italiano<input type="radio" name="idioma" id="it" value="it">
+    </div>
+    <!-- Contenido -->
+    <h1 id="titulo">Bienvenido a Consultoría Bosco</h1>
+    <h3 id="subtitulo">Este es el lugar donde tu negocio empieza a crecer</h3>
+    <p id="parrafo">El consultoria Bosco tenemos soluciones para su empresa, en marketing, administración y control de procesos</p><br>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Neque voluptate eum minus assumenda non, dolorum autem pariatur? 
+        Perferendis sit aspernatur quaerat qui sapiente, minima, reiciendis alias pariatur commodi accusantium doloremque!</p>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequatur nesciunt nisi porro inventore quo maxime vel! Iure illum, provident culpa iste tenetur atque doloremque, at pariatur possimus labore consequuntur ipsam!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus fugit sit totam consequatur quos velit perferendis natus? Nulla deserunt eligendi, corrupti illo quos hic. Modi suscipit cum odio nemo ipsum!</p>    
+
+    <script>
+        function cambiarIdioma() {
+            let idioma = document.getElementById("idioma").value;
+
+            if (idioma === "es") {
+                document.getElementById("titulo").innerText = "Bienvenido a Consultoría Bosco";
+                document.getElementById("subtitulo").innerText = "Este es el lugar donde tu negocio empieza a crecer";
+                document.getElementById("parrafo").innerText = "El consultoria Bosco tenemos soluciones para su empresa, en marketing, administración y control de procesos"
+            } 
+            else if (idioma === "en") {
+                document.getElementById("titulo").innerText = "Welcome to Bosco Consulting";
+                document.getElementById("subtitulo").innerText = "This is where your business starts to grow";
+                document.getElementById("parrafo").innerText = "At Bosco Consulting, we have solutions for your company in marketing, administration, and process control.";
+            } 
+            else if (idioma === "fr") {
+                document.getElementById("titulo").innerText = "Bienvenue chez Bosco Consulting";
+                document.getElementById("subtitulo").innerText = "C'est ici que votre entreprise commence à se développer";
+                document.getElementById("parrafo").innerText = "Chez Bosco Consulting, nous proposons des solutions pour votre entreprise en matière de marketing, d'administration et de contrôle des processus.";
+            }
+            else if (idioma === "it") {
+                document.getElementById("titulo").innerText = "Benvenuti in Bosco Consulting";
+                document.getElementById("subtitulo").innerText = "È qui che la tua attività inizia a crescere";
+                document.getElementById("parrafo").innerText = "Noi di Bosco Consulting offriamo soluzioni per la vostra azienda in ambito marketing, amministrazione e controllo dei processi.";
+            }
+        }
+    </script>
+
+</body>
+</html>
